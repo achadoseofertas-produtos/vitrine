@@ -126,5 +126,27 @@
     "publicado": false,
     "ordem": "",
     "cupom": ""
+  },
+  {
+    "codigo": "SUPORTE",
+    "titulo": "ELG Suporte Articulado para Monitor 17 a 35 Polegadas Pistão a Gás F80N",
+    "loja": "Loja Oficial Verificada",
+    "chave_loja": "outra",
+    "cor_loja": "#22C55E",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "Compra Segura",
+    "preco": "R$ 99,90",
+    "preco_anterior": "",
+    "beneficios": [
+      "Libera espaço real na mesa",
+      "Ajuste suave de altura e giro 360°",
+      "Organizador de cabos integrado"
+    ],
+    "link": "https://link.amazon/B0eOXzG4M",
+    "foto": "assets/SUPORTE.webp",
+    "score": 85,
+    "publicado": false,
+    "ordem": "",
+    "cupom": ""
   }
 ]
