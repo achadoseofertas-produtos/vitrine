@@ -148,5 +148,27 @@
     "publicado": false,
     "ordem": "",
     "cupom": ""
+  },
+  {
+    "codigo": "ELECTROLUX",
+    "titulo": "Electrolux Kit 4 Potes Herméticos Plástico Multiuso Vedação Silicone BPA Free",
+    "loja": "Loja Oficial Verificada",
+    "chave_loja": "outra",
+    "cor_loja": "#22C55E",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "Compra Segura",
+    "preco": "R$ 52,71",
+    "preco_anterior": "",
+    "beneficios": [
+      "Vedação total que conserva alimentos frescos",
+      "Livre de BPA vai ao freezer e micro-ondas",
+      "Design empilhável que economiza espaço"
+    ],
+    "link": "https://link.amazon/B0igVTPI3",
+    "foto": "assets/ELECTROLUX.webp",
+    "score": 85,
+    "publicado": false,
+    "ordem": "",
+    "cupom": ""
   }
 ]
