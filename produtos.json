@@ -170,5 +170,27 @@
     "publicado": false,
     "ordem": "",
     "cupom": ""
+  },
+  {
+    "codigo": "FIFINE",
+    "titulo": "FIFINE AM8 Microfone Dinâmico USB XLR para Gravação de Podcast e Streaming",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 291,55",
+    "preco_anterior": "",
+    "beneficios": [
+      "Conexão dupla USB e XLR profissional",
+      "Áudio limpo sem ruídos com botão mute rápido",
+      "Iluminação RGB e base de mesa inclusa"
+    ],
+    "link": "https://www.amazon.com.br/FIFINE-transmiss%C3%A3o-computador-YouTube-AmpliGame-AM8/dp/B0BMFQP2ZZ?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=13Y7VIB30D2PS&dib=eyJ2IjoiMSJ9.2Ho3VrNiv-RYB8Ikrk4nrnRd-BE19Fb_TEwray1OTxuTYDnF_2eGsZxrz3HforzeMMy2lOcAJ_QTaGP0F7K1FryQ5gSnVF2dN5qovQdahcJyW2flubE1ZcFrIOwjMoOJce9hmItjcqtguTNVDQ5SB1pG2oUpmEDM6QEUVQEOTzpbhELb5GPkoYS8K5ZvgZZt8Oco2-PTvhZiqijSCF9TZbM603a0E4Cmr6tthGsR0BjItECokGwHswJ8wHl28I2lEdRF-b0J0qx85sWsEvi0qsyW6lPxGGhnDHSQ4BlXAoA.NxyFpJV3waI84fGbRJ8dro5x7T60sJBXX3eLGLxkS-0&dib_tag=se&keywords=ifine%2Bam8%2Bmicrofone%2Bdin%C3%A2mico%2Busb%2Fxlr%2B%28r%2B%24291%29&qid=1795943587&refinements=p_n_free_shipping_eligible%3A19171733011&rnid=19171732011&sprefix=ifine%2Bam8%2Bmicrofone%2Bdin%C3%A2mico%2Busb%2Fxlr%2Br%2B%24291%2B%2Caps%2C222&sr=8-5&ufe=app_do%3Aamzn1.fos.fcd6d665-32ba-4479-9f21-b774e276a678&th=1&linkCode=ll2&tag=achadosofe02e-20&linkId=956cb905c03b83b8f6f8c6c063a6f06b&ref_=as_li_ss_tl",
+    "foto": "assets/FIFINE.webp",
+    "score": 80,
+    "publicado": false,
+    "ordem": "",
+    "cupom": ""
   }
 ]
