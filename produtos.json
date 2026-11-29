@@ -192,5 +192,27 @@
     "publicado": false,
     "ordem": "",
     "cupom": ""
+  },
+  {
+    "codigo": "GALAXYFIT",
+    "titulo": "Smartwatch Samsung Galaxy Fit3 Display AMOLED 1.6 Polegadas Grafite",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 169,00",
+    "preco_anterior": "",
+    "beneficios": [
+      "Tela AMOLED vibrante de 1,6 polegadas",
+      "Bateria de longa duração até 13 dias",
+      "Monitora mais de 100 treinos e sono"
+    ],
+    "link": "https://www.amazon.com.br/Smartwatch-Samsung-Galaxy-Display-Grafite/dp/B0CVCLGV1W?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1S8FGIOKYKPJ&dib=eyJ2IjoiMSJ9.rAOj3whdHBaKEuXIKMBzb3pXnR7ElYVB-dzJsbuQ5G_pzNri9oQ5N7SbtkyRlaVhLgNLGvxhoZSjXk3qfuqzIJvYnZiajteliToY__ypRd4TNsdF-Pf6TQae2G_kgpb2BoEKtRu3ZPZ7OQ7E00MkfbTm9GMr8rG9MB2N857PCMTrwdzhKVhILsXk-zgjtzPHEKTsSFUpq5rJioU4cnm-ASXRQg1aieMPZE0DSNEfnwSmHwk0mIYiZrO3S6TB8Hbe3h02Ox6FK_mEZosVgdzjx2JNSU_gqYk0x2w5mJGHQo0.X16e43_YPMpt7lQaIEUz3BIFT3v1tdAe6olKH4fQGLk&dib_tag=se&keywords=Smartwatch%2BAMOLED&qid=1795945190&refinements=p_n_free_shipping_eligible%3A19171733011%2Cp_36%3A-50000&rnid=16254006011&sprefix=smartwatch%2Bamoled%2Caps%2C441&sr=8-7&ufe=app_do%3Aamzn1.fos.e2a72b44-141c-4388-8328-0f236d4ca577&th=1&linkCode=ll2&tag=achadosofe02e-20&linkId=b7bc10b82dd811ab73f8ae0a76a9b307&ref_=as_li_ss_tl",
+    "foto": "assets/GALAXYFIT.webp",
+    "score": 80,
+    "publicado": false,
+    "ordem": "",
+    "cupom": ""
   }
 ]
