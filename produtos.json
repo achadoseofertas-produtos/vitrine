@@ -214,5 +214,27 @@
     "publicado": false,
     "ordem": "",
     "cupom": ""
+  },
+  {
+    "codigo": "BALANCA",
+    "titulo": "Balança Digital Corporal Bioimpedância Smart Aplicativo Relaxmedic",
+    "loja": "Shopee Brasil",
+    "chave_loja": "shopee",
+    "cor_loja": "#EE4D2D",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "Shopee Oficial",
+    "preco": "R$ 112,01",
+    "preco_anterior": "",
+    "beneficios": [
+      "Mede peso gordura corporal e IMC no app",
+      "Conexão Bluetooth compatível com iOS e Android",
+      "Entrega Full oficial Relaxmedic até 180kg"
+    ],
+    "link": "https://s.shopee.com.br/6Amy2zDYCp",
+    "foto": "assets/BALANCA.webp",
+    "score": 100,
+    "publicado": false,
+    "ordem": "",
+    "cupom": ""
   }
 ]
