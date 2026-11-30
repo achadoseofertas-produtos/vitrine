@@ -312,5 +312,27 @@
     "publicado": false,
     "ordem": "",
     "cupom": ""
+  },
+  {
+    "codigo": "ESCOVA",
+    "titulo": "Escova Secadora Mondial Ceramic Pink Drop 1300W Bivolt ES-22",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 129,99",
+    "preco_anterior": "",
+    "beneficios": [
+      "Seca alisa e modela com 1300W de potência",
+      "Revestimento cerâmico que protege os fios",
+      "Bivolt chaveado com 3 temperaturas"
+    ],
+    "link": "https://www.amazon.com.br/MONDIAL-Escova-Secadora-Ceramic-Bivolt/dp/B0GWFP749P?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=90D0VK865XIG&dib=eyJ2IjoiMSJ9.bL-N7-aAghsgKwRfg7vPgNcrEHj_Omdgg2T9YmXYMmFEMPckwdkJ-Hn9yRM1zPf13C5Ci370CEckM6-GdpzgJDxKmSTgjaZRRnc7LuTRU9_rPx72W0PmYs8QbQO21AMO1eCbKCQxCXi1mX7zCkUFKWerNu7KJHFNi48s29Kp3d8.q85Uff-U3LJuyFtRXQ9Xsfy8YUgsIoQfGQA54LC1fcc&dib_tag=se&keywords=Escova+Secadora+Mondial+Golden+Rose+ES-02+%28c%C3%B3digo+ESCOVA%29&psr=EY17&qid=1796042693&refinements=p_n_free_shipping_eligible%3A19171733011%2Cp_n_deal_type%3A23565492011&rnid=23565491011&sprefix=escova+secadora+mondial+golden+rose+es-02+c%C3%B3digo+escova+%2Caps%2C218&sr=8-6&ufe=app_do%3Aamzn1.fos.45d70dca-64c9-4dda-a33f-ade433aacd08&linkCode=ll2&tag=achadosofe02e-20&linkId=b44e1032a916bf807662d474ae1eb6f1&ref_=as_li_ss_tl",
+    "foto": "assets/ESCOVA.webp",
+    "score": 100,
+    "publicado": false,
+    "ordem": "",
+    "cupom": ""
   }
 ]
