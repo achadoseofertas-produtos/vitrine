@@ -334,5 +334,27 @@
     "publicado": false,
     "ordem": "",
     "cupom": ""
+  },
+  {
+    "codigo": "CREATINA",
+    "titulo": "Creatina Monohidratada 1Kg 100% Pura Importada Soldiers Nutrition",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 64,85",
+    "preco_anterior": "",
+    "beneficios": [
+      "Embalagem econômica de 1Kg com 50 por cento de desconto",
+      "100% pura monohidratada para força e ganho muscular",
+      "Mais de 45 mil avaliações positivas na Amazon"
+    ],
+    "link": "https://www.amazon.com.br/dp/B0BL5CSRBM?lv=shuf&channelId=425&plpRedirect=mhFallback&th=1&linkCode=ll2&tag=achadosofe02e-20&linkId=9b1afe91cd7b59f1143295b4f60b62b6&ref_=as_li_ss_tl",
+    "foto": "assets/CREATINA.webp",
+    "score": 100,
+    "publicado": false,
+    "ordem": "",
+    "cupom": ""
   }
 ]
