@@ -356,5 +356,27 @@
     "publicado": false,
     "ordem": "",
     "cupom": ""
+  },
+  {
+    "codigo": "SUPORTENOT",
+    "titulo": "Suporte para Notebook Base Giratoria 360 Graus Ajustavel",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 69,30",
+    "preco_anterior": "",
+    "beneficios": [
+      "Base giratoria 360 graus em aco carbono reforcado",
+      "Ajuste ergonomico de altura que alivia tensao no pescoco",
+      "Design vazado que evita superaquecimento do notebook"
+    ],
+    "link": "https://www.amazon.com.br/dp/B0FTHB3H48?tag=achadosofe02e-20",
+    "foto": "assets/SUPORTENOT.webp",
+    "score": 80,
+    "publicado": false,
+    "ordem": "",
+    "cupom": ""
   }
 ]
