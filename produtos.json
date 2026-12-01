@@ -19,7 +19,12 @@
     "score": 75,
     "publicado": true,
     "ordem": "2026-12-01T05:52:40",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Beleza & Cuidados",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "COMPRESSOR",
@@ -39,7 +44,14 @@
     "score": 100,
     "publicado": true,
     "ordem": "2026-11-27T05:52:55",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Outros",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Preço competitivo",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "SMARTWATCH",
@@ -59,7 +71,13 @@
     "score": 92,
     "publicado": true,
     "ordem": "2026-11-26T11:34:14",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Tech & Setup",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "MICROFONE",
@@ -81,7 +99,14 @@
     "score": 100,
     "publicado": true,
     "ordem": "2026-11-26T07:59:27",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Tech & Setup",
+    "resumo": [
+      "Nota alta (4,9/5)",
+      "Loja e entrega oficiais",
+      "Preço competitivo",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "SANDUICHE",
@@ -103,7 +128,14 @@
     "score": 100,
     "publicado": false,
     "ordem": "",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Eletrodomésticos",
+    "resumo": [
+      "Nota alta (4,9/5)",
+      "Loja e entrega oficiais",
+      "Preço competitivo",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "FURADEIRA",
@@ -125,7 +157,13 @@
     "score": 100,
     "publicado": false,
     "ordem": "",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Outros",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "HOTWHEELS",
@@ -147,15 +185,22 @@
     "score": 100,
     "publicado": false,
     "ordem": "",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Outros",
+    "resumo": [
+      "Nota alta (4,9/5)",
+      "Loja e entrega oficiais",
+      "Preço competitivo",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "SUPORTE",
     "titulo": "ELG Suporte Articulado para Monitor 17 a 35 Polegadas Pistão a Gás F80N",
-    "loja": "Loja Oficial Verificada",
-    "chave_loja": "outra",
-    "cor_loja": "#22C55E",
-    "cor_texto_loja": "#FFFFFF",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
     "selo": "Compra Segura",
     "preco": "R$ 99,90",
     "preco_anterior": "",
@@ -169,15 +214,21 @@
     "score": 85,
     "publicado": false,
     "ordem": "",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Tech & Setup",
+    "resumo": [
+      "Nota alta (4,9/5)",
+      "Preço competitivo",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "ELECTROLUX",
     "titulo": "Electrolux Kit 4 Potes Herméticos Plástico Multiuso Vedação Silicone BPA Free",
-    "loja": "Loja Oficial Verificada",
-    "chave_loja": "outra",
-    "cor_loja": "#22C55E",
-    "cor_texto_loja": "#FFFFFF",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
     "selo": "Compra Segura",
     "preco": "R$ 52,71",
     "preco_anterior": "",
@@ -191,7 +242,13 @@
     "score": 85,
     "publicado": false,
     "ordem": "",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Casa & Cozinha",
+    "resumo": [
+      "Nota alta (4,9/5)",
+      "Preço competitivo",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "FIFINE",
@@ -213,7 +270,13 @@
     "score": 80,
     "publicado": false,
     "ordem": "",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Tech & Setup",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "GALAXYFIT",
@@ -235,7 +298,13 @@
     "score": 80,
     "publicado": false,
     "ordem": "",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Tech & Setup",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "BALANCA",
@@ -257,61 +326,13 @@
     "score": 100,
     "publicado": false,
     "ordem": "",
-    "cupom": ""
-  },
-  {
-    "codigo": "BANHEIRO",
-    "titulo": "Kit para banheiro lavabo preto em cerâmica, tampa",
-    "loja": "Shopee Brasil",
-    "chave_loja": "shopee",
-    "cor_loja": "#EE4D2D",
-    "cor_texto_loja": "#FFFFFF",
-    "selo": "",
-    "preco": "R$ 174,97",
-    "preco_anterior": "",
-    "beneficios": [],
-    "link": "https://shopee.com.br/Kit-para-banheiro-lavabo-preto-em-cer%C3%A2mica-tampa-em-bambu-dispenser-sabonete-l%C3%ADquido-porta-escova-i.383745466.22992862683",
-    "foto": "",
-    "score": null,
-    "publicado": false,
-    "ordem": "",
-    "cupom": ""
-  },
-  {
-    "codigo": "MICROFONE2",
-    "titulo": "Mini Microfone De Lapela Sem Fio Profissional Magnético",
-    "loja": "Shopee Brasil",
-    "chave_loja": "shopee",
-    "cor_loja": "#EE4D2D",
-    "cor_texto_loja": "#FFFFFF",
-    "selo": "",
-    "preco": "",
-    "preco_anterior": "",
-    "beneficios": [],
-    "link": "https://shopee.com.br/Mini-Microfone-De-Lapela-Sem-Fio-Profissional-Magn%C3%A9tico-Com-Cancelamento-De-Ru%C3%ADdo-Para-iPhone-Android-Type-C-Phone-i.262367779.24521047734",
-    "foto": "assets/MICROFONE2.webp",
-    "score": null,
-    "publicado": false,
-    "ordem": "",
-    "cupom": ""
-  },
-  {
-    "codigo": "MICROFONE3",
-    "titulo": "Microfone Sem Fio Lapela Magnetico 2 em 1 Fam Bell M2",
-    "loja": "Shopee Brasil",
-    "chave_loja": "shopee",
-    "cor_loja": "#EE4D2D",
-    "cor_texto_loja": "#FFFFFF",
-    "selo": "",
-    "preco": "",
-    "preco_anterior": "",
-    "beneficios": [],
-    "link": "https://shopee.com.br/product/345226472/19399677024",
-    "foto": "assets/MICROFONE3.webp",
-    "score": null,
-    "publicado": false,
-    "ordem": "",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Saúde & Fitness",
+    "resumo": [
+      "Nota alta (5,0/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "LAPELA",
@@ -333,7 +354,12 @@
     "score": 80,
     "publicado": false,
     "ordem": "",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Tech & Setup",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "ESCOVA",
@@ -355,7 +381,13 @@
     "score": 100,
     "publicado": false,
     "ordem": "",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Beleza & Cuidados",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "CREATINA",
@@ -377,7 +409,14 @@
     "score": 100,
     "publicado": false,
     "ordem": "",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Saúde & Fitness",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Preço competitivo",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "SUPORTENOT",
@@ -399,7 +438,12 @@
     "score": 80,
     "publicado": false,
     "ordem": "",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Tech & Setup",
+    "resumo": [
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ]
   },
   {
     "codigo": "MOUSE",
@@ -421,6 +465,12 @@
     "score": 100,
     "publicado": false,
     "ordem": "",
-    "cupom": ""
+    "cupom": "",
+    "categoria": "Tech & Setup",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ]
   }
 ]
