@@ -1,5 +1,27 @@
 [
   {
+    "codigo": "ONEBLADE",
+    "titulo": "Aparador e Barbeador Eletrico de Precisao Bivolt a Prova dAgua",
+    "loja": "Loja Oficial Verificada",
+    "chave_loja": "outra",
+    "cor_loja": "#22C55E",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "Compra Segura",
+    "preco": "R$ 99,90",
+    "preco_anterior": "",
+    "beneficios": [
+      "Apara contorna e raspa qualquer comprimento de pelo sem irritar a pele",
+      "Lamina dupla face a prova dagua para usar seco ou no banho",
+      "Bateria recarregavel via USB com pentes de altura inclusos"
+    ],
+    "link": "https://magazineluiza.onelink.me/589508454/3rirxx06",
+    "foto": "assets/ONEBLADE.webp",
+    "score": 75,
+    "publicado": true,
+    "ordem": "2026-12-01T05:52:40",
+    "cupom": ""
+  },
+  {
     "codigo": "COMPRESSOR",
     "titulo": "Compressor De Ar Portatil Ver 815 Com Tela Digital",
     "loja": "Mercado Livre",
@@ -375,6 +397,28 @@
     "link": "https://www.amazon.com.br/dp/B0FTHB3H48?tag=achadosofe02e-20",
     "foto": "assets/SUPORTENOT.webp",
     "score": 80,
+    "publicado": false,
+    "ordem": "",
+    "cupom": ""
+  },
+  {
+    "codigo": "MOUSE",
+    "titulo": "Mouse Sem Fio Logitech M240 Bluetooth Clique Silencioso Ambidestro",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 59,90",
+    "preco_anterior": "",
+    "beneficios": [
+      "Conexao Bluetooth rapida sem precisar de porta USB",
+      "Clique silencioso com 90 por cento menos ruido",
+      "Pilha AA inclusa com bateria de ate 18 meses"
+    ],
+    "link": "https://www.amazon.com.br/Logitech-Bluetooth-Silencioso-Ambidestro-Compat%C3%ADvel/dp/B0DTJKLBBQ?dib=eyJ2IjoiMSJ9.q_Hil9-2AlKRsh7k5UPMjL6AKMFOSNjJ75idsFkYjUW_wqWC3iiGTjM2KqV4gKVcTWfD-jYplvBkyaS1GjGQdPM9IZRWXlWE6SytneltQEHyFS0s3YPHAXW3T4tYxcVNL7EinOode2KaJkxUE2NOgLalwOhgUcQwdj4Y5AupMNOjs2rGdR7Sg2Pm6ZbFiee2vzY5zvmC7zygcv6pE1mu0MPcemTA78SiRqfczaj4ne7Ph8kXx7Q98gKbdAgEuK5zGAxgIt1fu9xTWxMfPursMjp8yJ97LIJ7LZVzDIR0SfU.542CYOfmbUATYU1fHy6w6-FPIpGhVsaa8FUbMSeh-Y8&dib_tag=se&keywords=Mouse%2BSem%2BFio%2BLogitech%2BM170%2BPreto&psr=EY17&qid=1796050876&refinements=p_n_free_shipping_eligible%3A19171733011%2Cp_n_deal_type%3A23565492011&rnid=23565491011&sr=8-5&th=1&linkCode=ll2&tag=achadosofe02e-20&linkId=2b971fddd80ec1221b83da2e30724ccc&ref_=as_li_ss_tl",
+    "foto": "assets/MOUSE.webp",
+    "score": 100,
     "publicado": false,
     "ordem": "",
     "cupom": ""
