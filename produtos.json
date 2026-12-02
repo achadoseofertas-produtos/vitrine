@@ -500,5 +500,32 @@
       "Loja e entrega oficiais",
       "Sem defeito crônico relatado"
     ]
+  },
+  {
+    "codigo": "KITTREINO",
+    "titulo": "Roda Abdominal Dupla e Suporte para Flexao Treino em Casa",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 46,27",
+    "preco_anterior": "",
+    "beneficios": [
+      "Roda abdominal dupla com tapete de apoio para proteger os joelhos",
+      "Suporte para flexao ergonomico que aumenta a amplitude do treino",
+      "Kit completo leve e desmontavel para treinar em casa ou viajar"
+    ],
+    "link": "https://www.amazon.com.br/dp/B0FFVDWKD5?tag=achadosofe02e-20",
+    "foto": "assets/KITTREINO.webp",
+    "score": 90,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Saúde & Fitness",
+    "resumo": [
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ]
   }
 ]
