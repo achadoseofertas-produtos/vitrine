@@ -472,5 +472,33 @@
       "Loja e entrega oficiais",
       "Sem defeito crônico relatado"
     ]
+  },
+  {
+    "codigo": "BARRA",
+    "titulo": "Barra Porta Fixa Flexao Treino Costas Braco Ajustavel",
+    "loja": "Mercado Livre",
+    "chave_loja": "ml",
+    "cor_loja": "#FFE600",
+    "cor_texto_loja": "#000000",
+    "selo": "Envio FULL",
+    "preco": "R$ 46,99",
+    "preco_anterior": "",
+    "beneficios": [
+      "Ajustavel de 62cm ate 1 metro para instalar na porta sem furar",
+      "Permite fazer barra fixa flexao abdominal e triceps em casa",
+      "Estrutura em ferro resistente com pegada acolchoada antiderrapante"
+    ],
+    "link": "https://meli.la/1g9tVC7",
+    "foto": "assets/BARRA.webp",
+    "score": 100,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Saúde & Fitness",
+    "resumo": [
+      "Nota alta (5,0/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ]
   }
 ]
