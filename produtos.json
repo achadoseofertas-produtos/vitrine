@@ -527,5 +527,33 @@
       "Loja e entrega oficiais",
       "Sem defeito crônico relatado"
     ]
+  },
+  {
+    "codigo": "MODELADOR",
+    "titulo": "Modelador de Cachos Ceramico Profissional Fino 9mm Bivolt Portatil",
+    "loja": "Magazine Luiza",
+    "chave_loja": "magalu",
+    "cor_loja": "#0086FF",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "Magalu Entrega",
+    "preco": "R$ 107,03",
+    "preco_anterior": "",
+    "beneficios": [
+      "Cilindro fino de 9mm com revestimento ceramico que protege os fios do calor",
+      "Aquecimento rapido e uniforme com ponta fria para modelar com seguranca",
+      "Bivolt automatico leve e compacto ideal para levar na bolsa ou viajar"
+    ],
+    "link": "https://magazineluiza.onelink.me/589508454/ct1yod6l",
+    "foto": "assets/MODELADOR.webp",
+    "score": 100,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Beleza & Cuidados",
+    "resumo": [
+      "Nota alta (5,0/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ]
   }
 ]
