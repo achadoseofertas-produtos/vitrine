@@ -555,33 +555,5 @@
       "Loja e entrega oficiais",
       "Sem defeito crônico relatado"
     ]
-  },
-  {
-    "codigo": "CANECAS",
-    "titulo": "Conjunto 2 Canecas de Cafe Ceramica Artesanal Esmaltada 175ml",
-    "loja": "AliExpress",
-    "chave_loja": "aliexpress",
-    "cor_loja": "#FF4747",
-    "cor_texto_loja": "#FFFFFF",
-    "selo": "Choice Brasil",
-    "preco": "R$ 93,76",
-    "preco_anterior": "",
-    "beneficios": [
-      "Acabamento artesanal exclusivo queimado em forno com visual sofisticado",
-      "Ceramica espessa de alta qualidade que mantem o cafe quentinho por mais tempo",
-      "Kit com 2 pecas de 175ml perfeito para uso diario ou presentear"
-    ],
-    "link": "https://s.click.aliexpress.com/e/_c3c3Q6ID",
-    "foto": "assets/CANECAS.webp",
-    "score": 100,
-    "publicado": false,
-    "ordem": "",
-    "cupom": "",
-    "categoria": "Outros",
-    "resumo": [
-      "Nota alta (5,0/5)",
-      "Loja e entrega oficiais",
-      "Sem defeito crônico relatado"
-    ]
   }
 ]
