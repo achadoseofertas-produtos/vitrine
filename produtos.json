@@ -1,5 +1,35 @@
 [
   {
+    "codigo": "GARRAFAMOD",
+    "titulo": "Garrafa Térmica 1L Aço Inox 304 Gelo 18h Quente 12h Alça Paracord MODUS",
+    "loja": "Mercado Livre",
+    "chave_loja": "ml",
+    "cor_loja": "#FFE600",
+    "cor_texto_loja": "#000000",
+    "selo": "Envio FULL",
+    "preco": "R$ 69,99",
+    "preco_anterior": "",
+    "beneficios": [
+      "Aço inoxidável 304 livre de BPA sem odor",
+      "Mantém bebidas geladas por 18h e quentes por 12h",
+      "Alça de paracord com mosquetão integrado para transporte"
+    ],
+    "link": "https://meli.la/228kqre",
+    "foto": "assets/GARRAFAMOD.webp",
+    "score": 100,
+    "publicado": true,
+    "ordem": "2026-12-06T09:03:33",
+    "cupom": "",
+    "categoria": "Casa & Cozinha",
+    "resumo": [
+      "Nota alta (4,9/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/garrafamod.html"
+  },
+  {
     "codigo": "HOVER85",
     "titulo": "Hoverboard Skate Elétrico 8.5\" Off-Road Brinovar 700W Bluetooth LED",
     "loja": "Mercado Livre",
@@ -596,35 +626,5 @@
     ],
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/modelador.html"
-  },
-  {
-    "codigo": "GARRAFAMOD",
-    "titulo": "Garrafa Térmica 1L Aço Inox 304 Gelo 18h Quente 12h Alça Paracord MODUS",
-    "loja": "Mercado Livre",
-    "chave_loja": "ml",
-    "cor_loja": "#FFE600",
-    "cor_texto_loja": "#000000",
-    "selo": "Envio FULL",
-    "preco": "R$ 69,99",
-    "preco_anterior": "",
-    "beneficios": [
-      "Aço inoxidável 304 livre de BPA sem odor",
-      "Mantém bebidas geladas por 18h e quentes por 12h",
-      "Alça de paracord com mosquetão integrado para transporte"
-    ],
-    "link": "https://meli.la/228kqre",
-    "foto": "assets/GARRAFAMOD.webp",
-    "score": 100,
-    "publicado": false,
-    "ordem": "",
-    "cupom": "",
-    "categoria": "Casa & Cozinha",
-    "resumo": [
-      "Nota alta (4,9/5)",
-      "Loja e entrega oficiais",
-      "Sem defeito crônico relatado"
-    ],
-    "auditoria_aprovada": true,
-    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/garrafamod.html"
   }
 ]
