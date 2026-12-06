@@ -566,5 +566,35 @@
     ],
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/modelador.html"
+  },
+  {
+    "codigo": "HOVER85",
+    "titulo": "Hoverboard Skate Elétrico 8.5\" Off-Road Brinovar 700W Bluetooth LED",
+    "loja": "Mercado Livre",
+    "chave_loja": "ml",
+    "cor_loja": "#FFE600",
+    "cor_texto_loja": "#000000",
+    "selo": "Envio FULL",
+    "preco": "R$ 1.388,99",
+    "preco_anterior": "",
+    "beneficios": [
+      "Motores duplos de 700W (2x 350W) com alto torque para rampas leves e pisos irregulares",
+      "Rodas robustas de 8.5\" com aro em aço e pneu maciço que não fura",
+      "Bateria de lítio 36V 4.4Ah (até 16 km/h, carga até 100 kg), LED frontal e Bluetooth"
+    ],
+    "link": "https://meli.la/11G1nNu",
+    "foto": "assets/HOVER85.webp",
+    "score": 80,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Tech & Setup",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/hover85.html"
   }
 ]
