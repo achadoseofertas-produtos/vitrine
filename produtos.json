@@ -678,5 +678,36 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/mouseelg.html",
     "publicado_em": null
+  },
+  {
+    "codigo": "ONEBLADECORPO",
+    "titulo": "Aí, ó.... Philips OneBlade Rosto e Corpo Barbeador e Aparador Elétrico",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 179,90",
+    "preco_anterior": "",
+    "beneficios": [
+      "Rosto e corpo com protetor",
+      "100% à prova d'água",
+      "Bateria 45 min sem irritar"
+    ],
+    "link": "https://link.amazon/B0dH8SCXL",
+    "foto": "assets/ONEBLADECORPO.webp",
+    "score": 80,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Beleza & Cuidados",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/onebladecorpo.html",
+    "publicado_em": null
   }
 ]
