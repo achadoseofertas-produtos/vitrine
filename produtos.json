@@ -709,5 +709,36 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/onebladecorpo.html",
     "publicado_em": null
+  },
+  {
+    "codigo": "CAIXAMOR34L",
+    "titulo": "Aí, ó.... Caixa Térmica 34L Mor Preta Alça com Trava e Porta-Copos",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 98,00",
+    "preco_anterior": "",
+    "beneficios": [
+      "Capacidade gigante de 34 litros",
+      "Alça com trava de segurança",
+      "Tampa com suporte para bebidas"
+    ],
+    "link": "https://link.amazon/B01cZXjFr",
+    "foto": "assets/CAIXAMOR34L.webp",
+    "score": 100,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "CHEGUEI20",
+    "categoria": "Outros",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/caixamor34l.html",
+    "publicado_em": null
   }
 ]
