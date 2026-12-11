@@ -647,5 +647,36 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/modelador.html",
     "publicado_em": null
+  },
+  {
+    "codigo": "MOUSEELG",
+    "titulo": "Aí, ó.... ELG Mouse Gamer Ultraleve 63g 12800 DPI RGB Switches Huano",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 99,90",
+    "preco_anterior": "",
+    "beneficios": [
+      "Ultraleve apenas 63g",
+      "Sensor 12.800 DPI",
+      "Switches Huano 20M cliques"
+    ],
+    "link": "https://link.amazon/B0eabBNUJ",
+    "foto": "assets/MOUSEELG.webp",
+    "score": 100,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "CHEGUEI20",
+    "categoria": "Tech & Setup",
+    "resumo": [
+      "Nota alta (5,0/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/mouseelg.html",
+    "publicado_em": null
   }
 ]
