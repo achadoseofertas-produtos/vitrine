@@ -650,7 +650,7 @@
   },
   {
     "codigo": "MOUSEELG",
-    "titulo": "Aí, ó.... ELG Mouse Gamer Ultraleve 63g 12800 DPI RGB Switches Huano",
+    "titulo": "ELG Mouse Gamer Ultraleve 63g 12800 DPI RGB Switches Huano",
     "loja": "Amazon Brasil",
     "chave_loja": "amazon",
     "cor_loja": "#FF9900",
@@ -681,7 +681,7 @@
   },
   {
     "codigo": "ONEBLADECORPO",
-    "titulo": "Aí, ó.... Philips OneBlade Rosto e Corpo Barbeador e Aparador Elétrico",
+    "titulo": "Philips OneBlade Rosto e Corpo Barbeador e Aparador Elétrico",
     "loja": "Amazon Brasil",
     "chave_loja": "amazon",
     "cor_loja": "#FF9900",
@@ -712,7 +712,7 @@
   },
   {
     "codigo": "CAIXAMOR34L",
-    "titulo": "Aí, ó.... Caixa Térmica 34L Mor Preta Alça com Trava e Porta-Copos",
+    "titulo": "Caixa Térmica 34L Mor Preta Alça com Trava e Porta-Copos",
     "loja": "Amazon Brasil",
     "chave_loja": "amazon",
     "cor_loja": "#FF9900",
@@ -739,6 +739,37 @@
     ],
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/caixamor34l.html",
+    "publicado_em": null
+  },
+  {
+    "codigo": "SECAGAMA01",
+    "titulo": "Secador de Cabelo GA.MA Italy Eleganza Plus Ceramic Ion 2100W 127V",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 117,77",
+    "preco_anterior": "",
+    "beneficios": [
+      "2100W de potência profissional",
+      "Tecnologia Ceramic Ion antifrizz",
+      "3 temperaturas e jato de ar frio"
+    ],
+    "link": "https://link.amazon/B0bTmZdRz",
+    "foto": "assets/SECAGAMA01.webp",
+    "score": 80,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Beleza & Cuidados",
+    "resumo": [
+      "Loja e entrega oficiais",
+      "Preço competitivo",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/secagama01.html",
     "publicado_em": null
   }
 ]
