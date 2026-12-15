@@ -771,5 +771,36 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/secagama01.html",
     "publicado_em": null
+  },
+  {
+    "codigo": "TENISCHUASER",
+    "titulo": "Tênis de Corrida Masculino Chuaser Running Placa de Carbono Leve",
+    "loja": "AliExpress",
+    "chave_loja": "aliexpress",
+    "cor_loja": "#FF4747",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "Choice Brasil",
+    "preco": "R$ 126,65",
+    "preco_anterior": "",
+    "beneficios": [
+      "Leveza extrema na passada",
+      "Amortecimento avançado de impacto",
+      "Tecido respirável e solado antiderrapante"
+    ],
+    "link": "https://s.click.aliexpress.com/e/_c3tthU7P",
+    "foto": "assets/TENISCHUASER.webp",
+    "score": 100,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Outros",
+    "resumo": [
+      "Nota alta (4,9/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/tenischuaser.html",
+    "publicado_em": null
   }
 ]
