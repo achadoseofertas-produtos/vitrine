@@ -802,5 +802,35 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/tenischuaser.html",
     "publicado_em": null
+  },
+  {
+    "codigo": "CAMERACCD",
+    "titulo": "CCD Câmera Digital HD 1080P Tela 2.8\" Zoom 18X Vlog",
+    "loja": "Shopee Brasil",
+    "chave_loja": "shopee",
+    "cor_loja": "#EE4D2D",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "",
+    "preco": "R$ 133,00",
+    "preco_anterior": "",
+    "beneficios": [
+      "Tela 2.8 polegadas e Zoom 18X",
+      "Gravação HD 1080P com MP3",
+      "Nota 4.9 com +7 mil vendidos"
+    ],
+    "link": "https://s.shopee.com.br/6fjftA39eE",
+    "foto": "assets/CAMERACCD.webp",
+    "score": 75,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Outros",
+    "resumo": [
+      "Nota alta (4,9/5)",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/cameraccd.html",
+    "publicado_em": null
   }
 ]
