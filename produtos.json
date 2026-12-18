@@ -922,5 +922,35 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/tenischuaser.html",
     "publicado_em": null
+  },
+  {
+    "codigo": "WOODMAMBO",
+    "titulo": "Perfume Paris Elysees Woody Mambo Masculino EDT 100ml",
+    "loja": "Shopee Brasil",
+    "chave_loja": "shopee",
+    "cor_loja": "#EE4D2D",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "",
+    "preco": "R$ 90,16",
+    "preco_anterior": "",
+    "beneficios": [
+      "Fragrância amadeirada aromática intensa",
+      "Loja Oficial Paris Elysees 100ml",
+      "Nota 4.9 com +2 mil vendidos"
+    ],
+    "link": "https://s.shopee.com.br/W95q4X7zJ",
+    "foto": "assets/WOODMAMBO.webp",
+    "score": 75,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Outros",
+    "resumo": [
+      "Nota alta (4,9/5)",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/woodmambo.html",
+    "publicado_em": null
   }
 ]
