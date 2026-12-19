@@ -952,5 +952,65 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/woodmambo.html",
     "publicado_em": null
+  },
+  {
+    "codigo": "BERMUDACARGO",
+    "titulo": "Bermuda Masculina Tactel Cargo Premium com Bolso Zíper",
+    "loja": "Shopee Brasil",
+    "chave_loja": "shopee",
+    "cor_loja": "#EE4D2D",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "",
+    "preco": "R$ 39,50",
+    "preco_anterior": "",
+    "beneficios": [
+      "Tecido Tactel secagem ultrarrápida",
+      "6 bolsos cargo funcionais com zíper",
+      "Nota 4.8 com +10 mil vendidos"
+    ],
+    "link": "https://s.shopee.com.br/5AuwokQSTy",
+    "foto": "assets/BERMUDACARGO.webp",
+    "score": 75,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Outros",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/bermudacargo.html",
+    "publicado_em": null
+  },
+  {
+    "codigo": "SPINNING120",
+    "titulo": "Bicicleta Ergométrica Spinning Academia Profissional 120kg",
+    "loja": "Shopee Brasil",
+    "chave_loja": "shopee",
+    "cor_loja": "#EE4D2D",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "",
+    "preco": "R$ 465,49",
+    "preco_anterior": "",
+    "beneficios": [
+      "Suporta até 120kg com estrutura reforçada",
+      "Regulagem de guidão, banco e intensidade",
+      "Nota 4.9 com +70 mil vendidos"
+    ],
+    "link": "https://s.shopee.com.br/6VQKPFWxQ3",
+    "foto": "assets/SPINNING120.webp",
+    "score": 75,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Saúde & Fitness",
+    "resumo": [
+      "Nota alta (4,9/5)",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/spinning120.html",
+    "publicado_em": null
   }
 ]
