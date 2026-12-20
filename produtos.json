@@ -1072,5 +1072,65 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/conjuntoassimetrico.html",
     "publicado_em": null
+  },
+  {
+    "codigo": "VESTIDOFENDA",
+    "titulo": "Vestido Longo Feminino com Fenda Lateral Malha Crepe Dior",
+    "loja": "Shopee Brasil",
+    "chave_loja": "shopee",
+    "cor_loja": "#EE4D2D",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "",
+    "preco": "R$ 71,91",
+    "preco_anterior": "",
+    "beneficios": [
+      "Malha crepe Dior firme sem transparência",
+      "Modelagem longa elegante com fenda lateral",
+      "Nota 4.8 com +92 mil favoritos na Shopee"
+    ],
+    "link": "https://s.shopee.com.br/4B2RBsLVcz",
+    "foto": "assets/VESTIDOFENDA.webp",
+    "score": 75,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Outros",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/vestidofenda.html",
+    "publicado_em": null
+  },
+  {
+    "codigo": "MACAQUINHODUNA",
+    "titulo": "Conjunto Feminino Crepe Duna Frente Única Estilo Macaquinho",
+    "loja": "Shopee Brasil",
+    "chave_loja": "shopee",
+    "cor_loja": "#EE4D2D",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "",
+    "preco": "R$ 70,00",
+    "preco_anterior": "",
+    "beneficios": [
+      "Tecido Crepe Duna leve que não amassa",
+      "Frente única soltinho com decote nas costas",
+      "Nota 4.8 com +10 mil vendidos"
+    ],
+    "link": "https://s.shopee.com.br/7pvjYp6lgx",
+    "foto": "assets/MACAQUINHODUNA.webp",
+    "score": 75,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Outros",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/macaquinhoduna.html",
+    "publicado_em": null
   }
 ]
