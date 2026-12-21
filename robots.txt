@@ -1,0 +1,7 @@
+# gerado por gerar_vitrine.py — não edite à mão.
+# GitHub Pages de projeto: rastreadores leem /robots.txt só na RAIZ do domínio; este arquivo vale apenas
+# se a vitrine for servida na raiz (domínio próprio). Mantenha o sitemap enviado no Search Console.
+User-agent: *
+Allow: /
+
+Sitemap: https://achadoseofertas-produtos.github.io/vitrine/sitemap.xml
