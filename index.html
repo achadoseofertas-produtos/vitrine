@@ -57,6 +57,7 @@ main{padding:16px}
 border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
 .ordem select:focus-visible{outline:3px solid var(--ok-soft);border-color:var(--ok)}
 .filtros.cats{padding-top:10px}
+.filtros.colecoes{padding:4px 0 10px}
 .filtros.lojas{padding-top:6px}
 .resumo{margin:0;font-size:13px;line-height:1.4;color:var(--ink);background:var(--ok-soft);border-radius:10px;padding:8px 10px}
 .resumo b{color:var(--ok)}
@@ -191,6 +192,7 @@ color:#eef4ff;font:inherit;font-size:20px;line-height:1;cursor:pointer}
   </div>
 </div></header>
 <main class="wrap">
+  <nav class="filtros colecoes" id="f-col" aria-label="Coleções"><button type="button" data-col="ate=50" aria-pressed="false">Até R$ 50 <span class="n">6</span></button><button type="button" data-col="ate=100&amp;ordem=preco" aria-pressed="false">Até R$ 100 · menor preço <span class="n">27</span></button><button type="button" data-col="cat=Tech+%26+Setup" aria-pressed="false">Tech &amp; Setup <span class="n">10</span></button><button type="button" data-col="cat=Beleza+%26+Cuidados" aria-pressed="false">Beleza &amp; Cuidados <span class="n">5</span></button><button type="button" data-col="cat=Sa%C3%BAde+%26+Fitness" aria-pressed="false">Saúde &amp; Fitness <span class="n">5</span></button></nav>
   <section class="hero-dupla" aria-labelledby="hero-t"><img src="assets/mascote-trio.webp" alt="Kauí, a especialista da curadoria, segurando uma lupa com check verde; Lupi, a arara azul e amarela caçadora de ofertas; e Kauã, o especialista, fazendo joinha" width="640" height="512" decoding="async"><div><h2 id="hero-t">Kauí, Kauã &amp; Lupi: o time dos achados</h2><p>Cada oferta mostra quem indica e por quê, com base nos dados do catálogo.</p><ul class="papeis"><li><b class="cor-k">Kauí</b> mostra o que a curadoria conferiu</li><li><b class="cor-k">Kauã</b> apresenta os achados masculinos nos vídeos</li><li><b class="cor-l">Lupi</b> destaca cupons e preços abaixo de R$ 100</li></ul><span class="prova"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>41 ofertas com auditoria aprovada</span></div></section>
   <p class="info" id="info" aria-live="polite"></p>
   <section class="grade" id="grade">
@@ -245,7 +247,7 @@ color:#eef4ff;font:inherit;font-size:20px;line-height:1;cursor:pointer}
   <p>Fazemos curadoria e comparação de ofertas de outras lojas. Não vendemos, não cobramos e não entregamos os produtos.</p>
   <p>Links de afiliado: se você comprar por um link desta vitrine, a loja pode nos pagar uma comissão. A compra é concluída no site da loja. Preço, estoque, envio e garantia são definidos pela loja e podem mudar.</p>
   
-  <p>Atualizado em 21/12/2026 09:26 · <a href="https://linktr.ee/achadoseofertas.produtos" rel="noopener">@achadoseofertas.produtos</a></p>
+  <p>Atualizado em 21/12/2026 11:04 · <a href="https://linktr.ee/achadoseofertas.produtos" rel="noopener">@achadoseofertas.produtos</a></p>
   <details class="privacidade" id="privacidade"><summary>Privacidade e cookies</summary><p>Se você aceitar, esta página usa o Google Analytics 4 (Google) para medir:</p><ul><li>páginas vistas (evento <code>page_view</code>) e o endereço da página, incluindo a busca no parâmetro <code>q</code> e a origem da visita (<code>utm_source</code>, <code>utm_medium</code>, <code>utm_campaign</code>);</li><li>cliques em “Ver oferta” (evento <code>click_afiliado</code>): só o código do produto, a loja e a origem da visita;</li><li>dados técnicos do navegador e localização aproximada, calculados pelo Google.</li></ul><p>Não pedimos nome, e-mail nem outro dado pessoal. Evite digitar dados pessoais na busca, porque ela aparece no endereço da página. Segundo o Google, o endereço IP é usado para serviços básicos (como localização aproximada e combate a spam) e descartado depois (<a href="https://support.google.com/analytics/answer/16871531" rel="noopener">fonte</a>). Anúncios personalizados e Google Signals ficam desligados.</p><p>Base: seu consentimento. Sem ele, nada é enviado ao Google. Você pode mudar a escolha a qualquer momento em <button type="button" class="link" id="prefs-cookies">Preferências de cookies</button>.</p><p>Controlador: Achados &amp; Ofertas — Curadoria Verificada. Contato sobre privacidade: <a href="mailto:achadosofertasprodutos@gmail.com">achadosofertasprodutos@gmail.com</a>.</p><p>Prazo de retenção dos dados no Google Analytics: 2 meses.</p></details>
 </footer>
 <aside class="vip m-lupi" id="vip" aria-label="Canais oficiais" hidden><span class="av"><img src="assets/mascote-lupi.webp" alt="" width="44" height="44" loading="lazy" decoding="async"></span><div><p><b>Canais oficiais</b>Novos achados da curadoria nos nossos canais.</p><div class="acoes"><a class="vip-link" href="https://whatsapp.com/channel/0029Vb9xbvi4IBhKjHDSdW0Y" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="vip-link t" href="https://t.me/achadoseofertasprodutos" target="_blank" rel="noopener noreferrer">Telegram</a></div></div><button type="button" class="vip-x" aria-label="Fechar aviso dos canais oficiais">×</button></aside>
@@ -347,6 +349,7 @@ const permitidos = {
   cat: [...document.querySelectorAll('#f-cat button')].map(b => b.dataset.cat),
   ate: [...selFaixa.options].map(o => o.value), ordem: [...selOrdem.options].map(o => o.value)};
 function syncFiltros(){
+  marcarColecoes();
   try {
     const u = urlComFiltros(location.href, {loja, cat, ate: faixa ? String(faixa) : '', ordem});
     if (u !== location.href) history.replaceState(null, '', u);
@@ -370,6 +373,33 @@ try {   // link compartilhado: a URL vence o estado restaurado; valor inválido 
   if (f.ordem) { selOrdem.value = f.ordem; ordem = f.ordem; }
 } catch (_) {}
 if (ordem !== 'destaques') ordenar();
+// <colecoes> Atalhos de coleção: cada um define ate/ordem/cat (o que não define volta ao padrão); loja e busca ficam
+// como estão. Marcado (aria-pressed) só quando os três batem exatamente. Clicar no marcado volta ao padrão.
+const COL_PADRAO = {ate: '', ordem: 'destaques', cat: 'todas'};
+function alvoColecao(params){
+  const sp = new URLSearchParams(params || ''), out = {};
+  for (const k of Object.keys(COL_PADRAO)) out[k] = sp.has(k) ? sp.get(k) : COL_PADRAO[k];
+  return out;
+}
+function casaColecao(params, estado){
+  const a = alvoColecao(params);
+  return Object.keys(COL_PADRAO).every(k => a[k] === String(estado[k]));
+}
+// </colecoes>
+const colecoes = [...document.querySelectorAll('#f-col button')];
+function marcarColecoes(){
+  const est = {ate: faixa ? String(faixa) : '', ordem, cat};
+  colecoes.forEach(b => b.setAttribute('aria-pressed', casaColecao(b.dataset.col, est)));
+}
+colecoes.forEach(b => b.addEventListener('click', () => {
+  const a = alvoColecao(b.getAttribute('aria-pressed') === 'true' ? '' : b.dataset.col);
+  if (!permitidos.cat.includes(a.cat) || !permitidos.ate.includes(a.ate) || !permitidos.ordem.includes(a.ordem)) return;
+  cat = a.cat; marcar('#f-cat button', 'cat', cat);
+  selFaixa.value = a.ate; faixa = Number(a.ate) || 0;
+  selOrdem.value = a.ordem; ordem = a.ordem;
+  ordenar(); aplicar(); syncFiltros();
+}));
+marcarColecoes();
 const MAX_Q = 60;
 function limpaQ(s){ return String(s || '').replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, MAX_Q); }
 function decodeSeguro(s){ try { return decodeURIComponent(s); } catch (_) { return ''; } }
