@@ -1417,5 +1417,101 @@
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/vestidojacquard.html",
     "publicado_em": null,
     "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/VESTIDOJACQUARD"
+  },
+  {
+    "codigo": "MOCHILACROWN",
+    "titulo": "Mochila de Viagem Expansível 30L-40L Romantic Crown Notebook 17\"",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 104,49",
+    "preco_anterior": "",
+    "beneficios": [
+      "Expansível de 30L para 40L com abertura 180 graus",
+      "Compartimento para notebook 17 polegadas e porta USB",
+      "Nota 4.8 em mais de 4.500 avaliações na Amazon"
+    ],
+    "link": "https://link.amazon/B0f6AFVsQ",
+    "foto": "assets/MOCHILACROWN.webp",
+    "score": 100,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Tech & Setup",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/mochilacrown.html",
+    "publicado_em": null,
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/MOCHILACROWN"
+  },
+  {
+    "codigo": "EXTRATORAWAP",
+    "titulo": "WAP Extratora Portátil Spot Cleaner W3 3 em 1 1450W",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 484,49",
+    "preco_anterior": "",
+    "beneficios": [
+      "Função 3 em 1: borrifa, esfrega e extrai manchas",
+      "Bico de autolimpeza com tanques de 1,1L e 850ml",
+      "Nota 4.8 em mais de 4.500 avaliações na Amazon"
+    ],
+    "link": "https://link.amazon/B0iHurJqg",
+    "foto": "assets/EXTRATORAWAP.webp",
+    "score": 100,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Outros",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/extratorawap.html",
+    "publicado_em": null,
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/EXTRATORAWAP"
+  },
+  {
+    "codigo": "STANLEYQUICKFLIP",
+    "titulo": "Stanley Garrafa Térmica Quick Flip Black 710ml",
+    "loja": "Amazon Brasil",
+    "chave_loja": "amazon",
+    "cor_loja": "#FF9900",
+    "cor_texto_loja": "#000000",
+    "selo": "Amazon Prime",
+    "preco": "R$ 145,25",
+    "preco_anterior": "",
+    "beneficios": [
+      "Aço inox 18/8 com tecnologia AeroLight e parede dupla",
+      "Mantém bebida gelada por até 12h (30h com gelo)",
+      "Nota 4.8 em mais de 14.700 avaliações na Amazon"
+    ],
+    "link": "https://link.amazon/B08B3VZH8",
+    "foto": "assets/STANLEYQUICKFLIP.webp",
+    "score": 100,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Casa & Cozinha",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/stanleyquickflip.html",
+    "publicado_em": null,
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/STANLEYQUICKFLIP"
   }
 ]
