@@ -1513,5 +1513,68 @@
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/stanleyquickflip.html",
     "publicado_em": null,
     "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/STANLEYQUICKFLIP"
+  },
+  {
+    "codigo": "POWERBANKMAGSAFE",
+    "titulo": "Bateria Externa Magnética MagSafe Power Bank 10000mAh 20W",
+    "loja": "AliExpress",
+    "chave_loja": "aliexpress",
+    "cor_loja": "#FF4747",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "Choice Brasil",
+    "preco": "R$ 89,27",
+    "preco_anterior": "",
+    "beneficios": [
+      "Capacidade real de 10.000mAh com corpo compacto em alumínio",
+      "Carregamento magnético sem fio 15W + saída USB-C rápida 20W",
+      "Envio rápido do Brasil com nota 4.8 e +1.000 vendidos"
+    ],
+    "link": "https://s.click.aliexpress.com/e/_c33u1WOm",
+    "foto": "assets/POWERBANKMAGSAFE.webp",
+    "score": 100,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Tech & Setup",
+    "resumo": [
+      "Nota alta (4,8/5)",
+      "Loja e entrega oficiais",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/powerbankmagsafe.html",
+    "publicado_em": null,
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/POWERBANKMAGSAFE"
+  },
+  {
+    "codigo": "LANTERNAWURKKOS",
+    "titulo": "Lanterna de Bolso Mini Wurkkos HD03 680LM RGB Recarregável USB-C",
+    "loja": "AliExpress",
+    "chave_loja": "aliexpress",
+    "cor_loja": "#FF4747",
+    "cor_texto_loja": "#FFFFFF",
+    "selo": "",
+    "preco": "R$ 113,37",
+    "preco_anterior": "",
+    "beneficios": [
+      "Brilho potente de até 680 lúmens com modo holofote e luz RGB",
+      "Corpo compacto em alumínio IPX4 com clipe magnético e carga USB-C",
+      "Nota 4.9 em 1.668 avaliações com +5.000 vendidos na Loja Oficial"
+    ],
+    "link": "https://s.click.aliexpress.com/e/_c4dPNSgi",
+    "foto": "assets/LANTERNAWURKKOS.webp",
+    "score": 75,
+    "publicado": false,
+    "ordem": "",
+    "cupom": "",
+    "categoria": "Outros",
+    "resumo": [
+      "Nota alta (4,9/5)",
+      "Sem defeito crônico relatado"
+    ],
+    "auditoria_aprovada": true,
+    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/lanternawurkkos.html",
+    "publicado_em": null,
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/LANTERNAWURKKOS"
   }
 ]
