@@ -220,37 +220,6 @@
     "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/CAMERACCD"
   },
   {
-    "codigo": "KITHIDRATANTE",
-    "titulo": "Kit Hidratante Corporal + Body Splash Feminino",
-    "loja": "Shopee Brasil",
-    "chave_loja": "shopee",
-    "cor_loja": "#EE4D2D",
-    "cor_texto_loja": "#FFFFFF",
-    "selo": "",
-    "preco": "R$ 94,91",
-    "preco_anterior": "",
-    "beneficios": [
-      "Hidratação prolongada e pele macia",
-      "Fragrância doce frutal envolvente",
-      "Nota 4.8 com +1 mil vendidos"
-    ],
-    "link": "https://s.shopee.com.br/5Auth9mcSn",
-    "foto": "assets/KITHIDRATANTE.webp",
-    "score": 75,
-    "publicado": true,
-    "ordem": "",
-    "cupom": "",
-    "categoria": "Outros",
-    "resumo": [
-      "Nota alta (4,8/5)",
-      "Sem defeito crônico relatado"
-    ],
-    "auditoria_aprovada": true,
-    "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/kithidratante.html",
-    "publicado_em": null,
-    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/KITHIDRATANTE"
-  },
-  {
     "codigo": "POWERBANK10K",
     "titulo": "Carregador Portátil Mini Power Bank 10000mAh",
     "loja": "Shopee Brasil",

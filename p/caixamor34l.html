@@ -52,10 +52,19 @@ color:#eef4ff;background:linear-gradient(135deg,#061026,#0B1D42);border:1px soli
 border:2px solid var(--m);color:var(--m);font-weight:900;font-size:20px}
 .av img{width:100%;height:100%;max-height:none;object-fit:cover;border-radius:0;background:#fff}.av.ini{background:#0B1D42}
 
+.topo-v{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;max-width:560px;
+box-sizing:border-box;margin:0 auto;padding:12px 16px;border-bottom:1px solid #dfe6e2}
+.marca-v{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:inherit;font-weight:800;text-decoration:none}
+.marca-v img{width:40px;height:40px;border-radius:50%;flex:none}.marca-v:hover span{text-decoration:underline}
+.todas-v{display:inline-flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;padding:8px 16px;
+border-radius:999px;border:1.5px solid #15803d;color:#15803d;font-weight:700;font-size:14px;text-decoration:none}
+.marca-v:focus-visible,.todas-v:focus-visible{outline:3px solid #15803d;outline-offset:2px}
+@media (max-width:480px){.todas-v{width:100%}}
+@media (prefers-color-scheme:dark){.topo-v{border-color:#26332c}.todas-v{color:#4ade80;border-color:#4ade80}}
+
 .preco{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;justify-content:center;margin:0 0 4px}
 .preco b{font-size:26px;color:#0f1a14}.preco s{color:#5b6b62}.economia{font-weight:700;color:#15803d}
 .verif{font-size:13px;margin:0 0 14px}.preco .conferir{font-size:17px;font-weight:700}.afil{font-size:13px;font-weight:700;margin:0 0 8px;color:#24332b}
-.voltar-v{margin:14px 0 0;font-size:14px}.voltar-v a{color:#15803d}
 .share{margin:22px 0 0;text-align:left}.share h2{font-size:16px;margin:0 0 8px}.share-b{display:flex;flex-wrap:wrap;gap:8px}
 .share-b a,.share-b button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;
 border-radius:999px;border:1.5px solid #15803d;background:transparent;color:#15803d;font:inherit;font-weight:700;
@@ -63,11 +72,12 @@ font-size:14px;text-decoration:none;cursor:pointer}
 .share-b a:focus-visible,.share-b button:focus-visible,.share input:focus-visible{outline:3px solid #15803d;outline-offset:2px}
 .share input{width:100%;box-sizing:border-box;margin-top:8px;min-height:40px;padding:0 10px;border:1.5px solid #c9d3cd;
 border-radius:10px;font:inherit;font-size:14px}.share-b [hidden],.share input[hidden]{display:none}
-@media (prefers-color-scheme:dark){.preco b{color:#eef4f0}.afil{color:#c9d6ce}.voltar-v a{color:#4ade80}
+@media (prefers-color-scheme:dark){.preco b{color:#eef4f0}.afil{color:#c9d6ce}
 .share-b a,.share-b button{color:#4ade80;border-color:#4ade80}.share input{background:#151d18;color:#eef4f0;border-color:#26332c}}
 </style>
 </head>
 <body>
+<header class="topo-v"><a class="marca-v" id="marca-v" href="../index.html"><img src="../assets/logo_achados_ofertas.webp" alt="" width="40" height="40" decoding="async"><span>Achados &amp; Ofertas</span></a><a class="todas-v" id="abrir" href="../index.html">← Ver todas as ofertas da Vitrine</a></header>
 <main>
 <img src="../assets/CAIXAMOR34L.webp" alt="Caixa Térmica 34L Mor Preta Alça com Trava e Porta-Copos" width="640" height="640">
 <h1>Caixa Térmica 34L Mor Preta Alça com Trava e Porta-Copos</h1>
@@ -75,16 +85,15 @@ border-radius:10px;font:inherit;font-size:14px}.share-b [hidden],.share input[hi
 <div class="preco"><span class="conferir">Conferir preço atual na loja</span></div><p class="verif">Auditado em 11/12/2026 · conferir preço atual na loja</p>
 <section class="parecer m-lupi" aria-labelledby="parecer-t"><span class="av"><img src="../assets/mascote-lupi.webp" alt="" width="44" height="44" loading="lazy" decoding="async"></span><div><h2 id="parecer-t">Lupi · Caçador de Ofertas</h2><p>Cupom de criador disponível: CHEGUEI20. Confira as regras na loja.</p><p class="nota">Oferta disponível no catálogo; confirme preço e condições na loja.</p></div></section>
 <div class="barra"><p class="afil">Link de afiliado · compra na Amazon</p><a class="cta" id="comprar" href="https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/CAIXAMOR34L" data-go="1" target="_blank" rel="nofollow sponsored noopener">Ver oferta na Amazon →</a><p class="nota">A compra é concluída no site da loja. Preço, estoque, envio e garantia são definidos pela loja e podem mudar.</p></div>
-<p class="voltar-v"><a id="abrir" href="../">Ver todas as ofertas da vitrine</a></p>
 <section class="share" aria-labelledby="share-t"><h2 id="share-t">Compartilhar esta página</h2><div class="share-b"><a class="wa-share" href="https://wa.me/?text=Caixa%20T%C3%A9rmica%2034L%20Mor%20Preta%20Al%C3%A7a%20com%20Trava%20e%20Porta-Copos%20https%3A%2F%2Fachadoseofertas-produtos.github.io%2Fvitrine%2Fp%2Fcaixamor34l.html%3Futm_source%3Dwhatsapp_share%26utm_medium%3Dsocial_share" target="_blank" rel="noopener noreferrer">Enviar no WhatsApp</a><button type="button" id="share-nativo" data-titulo="Caixa Térmica 34L Mor Preta Alça com Trava e Porta-Copos" hidden>Compartilhar</button><button type="button" id="share-copiar" hidden>Copiar link</button></div><input id="share-url" type="text" readonly value="https://achadoseofertas-produtos.github.io/vitrine/p/caixamor34l.html" aria-label="Link desta página" hidden><p class="nota" id="share-status" role="status" aria-live="polite"></p></section>
 <div class="canais"><a class="whats" href="https://whatsapp.com/channel/0029Vb9xbvi4IBhKjHDSdW0Y" target="_blank" rel="noopener noreferrer">Canal VIP WhatsApp</a><a class="tg" href="https://t.me/achadoseofertasprodutos" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✈️</span> Canal Telegram</a></div>
 <section class="cura" aria-labelledby="cura-t"><h2 id="cura-t">O que a curadoria conferiu</h2><ul><li>Nota alta (4,8/5)</li><li>Loja e entrega oficiais</li><li>Sem defeito crônico relatado</li></ul></section>
 <p class="nota">Links de afiliado: se você comprar por um link desta vitrine, a loja pode nos pagar uma comissão.</p>
 <p class="nota">Fazemos curadoria e comparação de ofertas de outras lojas. Não vendemos, não cobramos e não entregamos os produtos.</p>
-<section class="rel" aria-labelledby="rel-t"><h2 id="rel-t">Veja também</h2><ul><li><a href="compressor.html"><img src="../assets/COMPRESSOR.webp" alt="" width="160" height="120" loading="lazy" decoding="async"><span>Compressor De Ar Portatil Ver 815 Com Tela Digital</span><small>COMPRESSOR</small></a></li><li><a href="cameraccd.html"><img src="../assets/CAMERACCD.webp" alt="" width="160" height="120" loading="lazy" decoding="async"><span>CCD Câmera Digital HD 1080P Tela 2.8&quot; Zoom 18X Vlog</span><small>CAMERACCD</small></a></li><li><a href="kithidratante.html"><img src="../assets/KITHIDRATANTE.webp" alt="" width="160" height="120" loading="lazy" decoding="async"><span>Kit Hidratante Corporal + Body Splash Feminino</span><small>KITHIDRATANTE</small></a></li><li><a href="panelas10p.html"><img src="../assets/PANELAS10P.webp" alt="" width="160" height="120" loading="lazy" decoding="async"><span>Jogo de Panelas 10 Peças Antiaderente Cappuccino</span><small>PANELAS10P</small></a></li></ul></section>
+<section class="rel" aria-labelledby="rel-t"><h2 id="rel-t">Veja também</h2><ul><li><a href="compressor.html"><img src="../assets/COMPRESSOR.webp" alt="" width="160" height="120" loading="lazy" decoding="async"><span>Compressor De Ar Portatil Ver 815 Com Tela Digital</span><small>COMPRESSOR</small></a></li><li><a href="cameraccd.html"><img src="../assets/CAMERACCD.webp" alt="" width="160" height="120" loading="lazy" decoding="async"><span>CCD Câmera Digital HD 1080P Tela 2.8&quot; Zoom 18X Vlog</span><small>CAMERACCD</small></a></li><li><a href="panelas10p.html"><img src="../assets/PANELAS10P.webp" alt="" width="160" height="120" loading="lazy" decoding="async"><span>Jogo de Panelas 10 Peças Antiaderente Cappuccino</span><small>PANELAS10P</small></a></li><li><a href="furadeira.html"><img src="../assets/FURADEIRA.webp" alt="" width="160" height="120" loading="lazy" decoding="async"><span>Furadeira Parafusadeira Bateria 12V WAP BPF 12K3 Black</span><small>FURADEIRA</small></a></li></ul></section>
 
 </main>
-<script>(function(){var a=document.getElementById('abrir');try{var s=new URLSearchParams(location.search),u=new URL(a.getAttribute('href'),location.href);['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function(k){var v=s.get(k);if(v)u.searchParams.set(k,v.slice(0,100));});a.href=u.href;}catch(e){}})();</script><script>(function(){try{var s=new URLSearchParams(location.search),R=/^[a-z0-9][a-z0-9._-]{0,99}$/,N=/[0-9]{8,}/;document.querySelectorAll('a.cta[data-go]').forEach(function(a){var u=new URL(a.getAttribute('href'));['utm_source', 'utm_medium', 'utm_campaign'].forEach(function(k){var t=s.getAll(k);if(t.length!==1)return;var v=t[0].trim().toLowerCase();if(R.test(v)&&!N.test(v))u.searchParams.set(k,v);});a.href=u.href;});}catch(e){}})();</script>
+<script>(function(){['abrir','marca-v'].forEach(function(id){var a=document.getElementById(id);if(!a)return;try{var s=new URLSearchParams(location.search),u=new URL(a.getAttribute('href'),location.href);['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function(k){var v=s.get(k);if(v)u.searchParams.set(k,v.slice(0,100));});a.href=u.href;}catch(e){}});})();</script><script>(function(){try{var s=new URLSearchParams(location.search),R=/^[a-z0-9][a-z0-9._-]{0,99}$/,N=/[0-9]{8,}/;document.querySelectorAll('a.cta[data-go]').forEach(function(a){var u=new URL(a.getAttribute('href'));['utm_source', 'utm_medium', 'utm_campaign'].forEach(function(k){var t=s.getAll(k);if(t.length!==1)return;var v=t[0].trim().toLowerCase();if(R.test(v)&&!N.test(v))u.searchParams.set(k,v);});a.href=u.href;});}catch(e){}})();</script>
 <script>(function(){var i=document.getElementById('share-url'),st=document.getElementById('share-status'),
 c=document.getElementById('share-copiar'),n=document.getElementById('share-nativo');if(!i||!st||!c)return;
 var url=i.value;function msg(t){st.textContent='';setTimeout(function(){st.textContent=t;},60);}
