@@ -2010,7 +2010,8 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/frigideirafunda.html",
     "publicado_em": null,
-    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/FRIGIDEIRAFUNDA"
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/FRIGIDEIRAFUNDA",
+    "poster": "assets/FRIGIDEIRAFUNDA-poster.webp"
   },
   {
     "codigo": "CURRENRELOGIO",
@@ -2041,7 +2042,8 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/currenrelogio.html",
     "publicado_em": null,
-    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/CURRENRELOGIO"
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/CURRENRELOGIO",
+    "poster": "assets/CURRENRELOGIO-poster.webp"
   },
   {
     "codigo": "BOLSATOTE",
@@ -2072,7 +2074,8 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/bolsatote.html",
     "publicado_em": null,
-    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/BOLSATOTE"
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/BOLSATOTE",
+    "poster": "assets/BOLSATOTE-poster.webp"
   },
   {
     "codigo": "POTESVIDRO2",
@@ -2103,7 +2106,8 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/potesvidro2.html",
     "publicado_em": null,
-    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/POTESVIDRO2"
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/POTESVIDRO2",
+    "poster": "assets/POTESVIDRO2-poster.webp"
   },
   {
     "codigo": "BOTAMONTARIA",
@@ -2134,7 +2138,8 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/botamontaria.html",
     "publicado_em": null,
-    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/BOTAMONTARIA"
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/BOTAMONTARIA",
+    "poster": "assets/BOTAMONTARIA-poster.webp"
   },
   {
     "codigo": "GAABOR",
@@ -2196,7 +2201,8 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/principiaanti.html",
     "publicado_em": null,
-    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/PRINCIPIAANTI"
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/PRINCIPIAANTI",
+    "poster": "assets/PRINCIPIAANTI-poster.webp"
   },
   {
     "codigo": "ESPELHOORGANICO",
@@ -2227,7 +2233,8 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/espelhoorganico.html",
     "publicado_em": null,
-    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/ESPELHOORGANICO"
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/ESPELHOORGANICO",
+    "poster": "assets/ESPELHOORGANICO-poster.webp"
   },
   {
     "codigo": "SANDALIARASTEIRA",
@@ -2258,7 +2265,8 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/sandaliarasteira.html",
     "publicado_em": null,
-    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/SANDALIARASTEIRA"
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/SANDALIARASTEIRA",
+    "poster": "assets/SANDALIARASTEIRA-poster.webp"
   },
   {
     "codigo": "CHALEIRAAPITO",
@@ -2289,7 +2297,8 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/chaleiraapito.html",
     "publicado_em": null,
-    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/CHALEIRAAPITO"
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/CHALEIRAAPITO",
+    "poster": "assets/CHALEIRAAPITO-poster.webp"
   },
   {
     "codigo": "PRENSATERMICA",
@@ -2320,6 +2329,7 @@
     "auditoria_aprovada": true,
     "url_p5": "https://achadoseofertas-produtos.github.io/vitrine/p/prensatermica.html",
     "publicado_em": null,
-    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/PRENSATERMICA"
+    "link_go": "https://nsovquqjtpfdseunoemt.supabase.co/functions/v1/go/PRENSATERMICA",
+    "poster": "assets/PRENSATERMICA-poster.webp"
   }
 ]
